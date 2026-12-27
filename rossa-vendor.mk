@@ -75,3 +75,12 @@ PRODUCT_COPY_FILES += vendor/samsung/gprimeltexx/proprietary/vendor/lib/libqmi_c
 PRODUCT_COPY_FILES += vendor/samsung/gprimeltexx/proprietary/vendor/lib/libqmi_csi.so:system/vendor/lib/libqmi_csi.so
 PRODUCT_COPY_FILES += vendor/samsung/gprimeltexx/proprietary/vendor/lib/libqmi_encdec.so:system/vendor/lib/libqmi_encdec.so
 PRODUCT_COPY_FILES += vendor/samsung/gprimeltexx/proprietary/vendor/lib/libqmiservices.so:system/vendor/lib/libqmiservices.so
+
+# Camera daemon and interface libraries matching the rossa camera modules.
+# Without these the generic msm8916-common versions are installed.
+PRODUCT_COPY_FILES += \
+    vendor/samsung/rossa/proprietary/bin/mm-qcamera-daemon:system/bin/mm-qcamera-daemon \
+    vendor/samsung/rossa/proprietary/lib/libmmcamera_interface.so:system/lib/libmmcamera_interface.so \
+    vendor/samsung/rossa/proprietary/lib/libmmjpeg_interface.so:system/lib/libmmjpeg_interface.so \
+    vendor/samsung/rossa/proprietary/vendor/lib/libjpegdhw.so:system/vendor/lib/libjpegdhw.so \
+    vendor/samsung/rossa/proprietary/vendor/lib/libjpegehw.so:system/vendor/lib/libjpegehw.so
